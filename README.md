@@ -10,11 +10,13 @@
 
 ## 立即下载（v2.6.0）
 
-前往 [Releases 页面](https://github.com/1548san/SViewer/releases/latest) 查看全部文件，或直接点击下方链接下载安装包：
+- **Windows 用户（推荐）**：请优先前往 [**Microsoft Store 微软商店下载 SViewer**](https://apps.microsoft.com/detail/9MZT4RTVF8C9)，支持商店自动更新与官方签名验证。
+- **Linux 用户 / Windows 离线安装**：可前往 [Releases 页面](https://github.com/1548san/SViewer/releases/latest) 或点击下方直链下载：
 
-| 平台 | 文件 | 直接下载 | 安装 / 运行方式 |
+| 平台 | 推荐渠道 / 文件 | 直接链接 | 安装 / 运行方式 |
 | --- | --- | --- | --- |
-| **Windows (x64)** | `S_VIEWER_Setup_2.6.0.exe` | [下载 Windows 安装包](https://github.com/1548san/SViewer/releases/download/v2.6.0/S_VIEWER_Setup_2.6.0.exe) | 双击运行安装向导 |
+| **Windows（推荐）** | **Microsoft Store 微软商店** | [**前往微软商店下载**](https://apps.microsoft.com/detail/9MZT4RTVF8C9) | 在商店点击「获取」，自动接收后续更新 |
+| **Windows（离线 EXE）** | `S_VIEWER_Setup_2.6.0.exe` | [下载 Windows 安装包](https://github.com/1548san/SViewer/releases/download/v2.6.0/S_VIEWER_Setup_2.6.0.exe) | 双击运行安装向导（不方便使用微软商店时选用） |
 | **Linux (Ubuntu / Debian x86-64)** | `sviewer_2.6.0-linux.2_amd64.deb` | [下载 Linux `.deb` 安装包](https://github.com/1548san/SViewer/releases/download/v2.6.0/sviewer_2.6.0-linux.2_amd64.deb) | `sudo apt install ./sviewer_2.6.0-linux.2_amd64.deb` |
 | **Linux (通用 x86-64 免安装版)** | `SViewer-2.6.0-linux.2-x86_64.tar.gz` | [下载 Linux 免安装版](https://github.com/1548san/SViewer/releases/download/v2.6.0/SViewer-2.6.0-linux.2-x86_64.tar.gz) | `tar -xzf SViewer-2.6.0-linux.2-x86_64.tar.gz && ./SViewer/SViewer` |
 | **校验文件** | `SHA256SUMS.txt` | [下载 SHA-256 校验文件](https://github.com/1548san/SViewer/releases/download/v2.6.0/SHA256SUMS.txt) | 核对安装包完整性 |
@@ -76,7 +78,8 @@
 
 > **Notice**: This repository is for official binary distribution and release notes only. **Source code is not included** (All Rights Reserved).
 
-- **Windows (x64)**: Download [`S_VIEWER_Setup_2.6.0.exe`](https://github.com/1548san/SViewer/releases/download/v2.6.0/S_VIEWER_Setup_2.6.0.exe) and run the installer.
+- **Windows (Recommended)**: Download from [**Microsoft Store**](https://apps.microsoft.com/detail/9MZT4RTVF8C9) for automatic updates and Store signing.
+- **Windows (Offline Installer)**: Download [`S_VIEWER_Setup_2.6.0.exe`](https://github.com/1548san/SViewer/releases/download/v2.6.0/S_VIEWER_Setup_2.6.0.exe) and run the installer.
 - **Linux (Ubuntu / Debian x86-64)**: Download [`sviewer_2.6.0-linux.2_amd64.deb`](https://github.com/1548san/SViewer/releases/download/v2.6.0/sviewer_2.6.0-linux.2_amd64.deb) and install with `sudo apt install ./sviewer_2.6.0-linux.2_amd64.deb`.
 - **Linux (Portable x86-64)**: Download [`SViewer-2.6.0-linux.2-x86_64.tar.gz`](https://github.com/1548san/SViewer/releases/download/v2.6.0/SViewer-2.6.0-linux.2-x86_64.tar.gz), extract, and run `./SViewer/SViewer`.
 
