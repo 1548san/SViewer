@@ -4,7 +4,7 @@
 
 **SViewer** 是一款轻量、本地优先的桌面看图与文档浏览工具，现已支持 **Windows (x64)** 与 **Linux (x86-64)**。所有图片、文档和压缩包均在本地离线处理，无账号体系、无云端上传、无广告追踪。
 
-> **说明**：本仓库仅用于官方安装包的公开发布与产品说明，**不包含源代码**（闭源软件，保留所有权利）。
+> **说明**：本仓库仅用于官方安装包的公开发布与产品说明，**不包含源代码**。
 
 ---
 
@@ -76,7 +76,7 @@
 
 **SViewer** is a lightweight, local-first desktop viewer for images, archives, PSD, and PDF files on **Windows (x64)** and **Linux (x86-64)**. All files are processed locally with no account system, no ads, and no cloud uploads.
 
-> **Notice**: This repository is for official binary distribution and release notes only. **Source code is not included** (All Rights Reserved).
+> **Notice**: This repository is for official binary distribution and release notes only. **Source code is not included**.
 
 - **Windows (Recommended)**: Download from [**Microsoft Store**](https://apps.microsoft.com/detail/9MZT4RTVF8C9) for automatic updates and Store signing.
 - **Windows (Offline Installer)**: Download [`S_VIEWER_Setup_2.6.0.exe`](https://github.com/1548san/SViewer/releases/download/v2.6.0/S_VIEWER_Setup_2.6.0.exe) and run the installer.
@@ -87,5 +87,5 @@
 
 ## License
 
-Copyright © 2026 Suzukaze. All rights reserved.
+Copyright © 2026 Suzukaze.
 Third-party component notices and license texts are bundled inside each release package.
