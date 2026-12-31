@@ -1,91 +1,81 @@
 # SViewer
 
-[中文](#简介) | [English](#overview)
+English | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md)
 
-**SViewer** 是一款轻量、本地优先的桌面看图与文档浏览工具，现已支持 **Windows (x64)** 与 **Linux (x86-64)**。所有图片、文档和压缩包均在本地离线处理，无账号体系、无云端上传、无广告追踪。
+A lightweight, local-first desktop viewer for images, archives, PSD, and PDF files on **Windows (x64)** and **Linux (x86-64)**. All rendering, archive parsing, and OCR run locally with no accounts, telemetry, or cloud uploads.
 
-> **说明**：本仓库仅用于官方安装包的公开发布与产品说明，**不包含源代码**。
+> **Note**: This repository hosts official release packages and documentation only. Source code is not published here.
 
----
+## Download (v2.6.2)
 
-## 立即下载（v2.6.2）
+- **Windows (Recommended)**: Install via [**Microsoft Store**](https://apps.microsoft.com/detail/9MZT4RTVF8C9) for automatic updates and Store package signing.
+- **Linux / Windows Offline**: Download directly below or browse all releases on the [Releases page](https://github.com/1548san/SViewer/releases/latest).
 
-- **Windows 用户（推荐）**：请优先前往 [**Microsoft Store 微软商店下载 SViewer**](https://apps.microsoft.com/detail/9MZT4RTVF8C9)，支持商店自动更新与官方签名验证。
-- **Linux 用户 / Windows 离线安装**：可前往 [Releases 页面](https://github.com/1548san/SViewer/releases/latest) 或点击下方直链下载：
+| Platform | Package / Channel | Download | Installation |
+| :--- | :--- | :--- | :--- |
+| **Windows (Recommended)** | Microsoft Store | [Microsoft Store](https://apps.microsoft.com/detail/9MZT4RTVF8C9) | Install from Store; updates automatically |
+| **Windows (Offline)** | `S_VIEWER_Setup_2.6.2.exe` | [Download `.exe`](https://github.com/1548san/SViewer/releases/download/v2.6.2/S_VIEWER_Setup_2.6.2.exe) | Run the setup wizard |
+| **Linux (Ubuntu / Debian x86-64)** | `sviewer_2.6.2-linux.1_amd64.deb` | [Download `.deb`](https://github.com/1548san/SViewer/releases/download/v2.6.2/sviewer_2.6.2-linux.1_amd64.deb) | `sudo apt install ./sviewer_2.6.2-linux.1_amd64.deb` |
+| **Linux (Portable x86-64)** | `SViewer-2.6.2-linux.1-x86_64.tar.gz` | [Download `.tar.gz`](https://github.com/1548san/SViewer/releases/download/v2.6.2/SViewer-2.6.2-linux.1-x86_64.tar.gz) | `tar -xzf SViewer-2.6.2-linux.1-x86_64.tar.gz && ./SViewer/SViewer` |
+| **Checksums** | `SHA256SUMS.txt` | [Download SHA-256](https://github.com/1548san/SViewer/releases/download/v2.6.2/SHA256SUMS.txt) | Verify package integrity (`sha256sum -c`) |
 
-| 平台 | 推荐渠道 / 文件 | 直接链接 | 安装 / 运行方式 |
-| --- | --- | --- | --- |
-| **Windows（推荐）** | **Microsoft Store 微软商店** | [**前往微软商店下载**](https://apps.microsoft.com/detail/9MZT4RTVF8C9) | 在商店点击「获取」，自动接收后续更新 |
-| **Windows（离线 EXE）** | `S_VIEWER_Setup_2.6.2.exe` | [下载 Windows 安装包](https://github.com/1548san/SViewer/releases/download/v2.6.2/S_VIEWER_Setup_2.6.2.exe) | 双击运行安装向导（不方便使用微软商店时选用） |
-| **Linux (Ubuntu / Debian x86-64)** | `sviewer_2.6.2-linux.1_amd64.deb` | [下载 Linux `.deb` 安装包](https://github.com/1548san/SViewer/releases/download/v2.6.2/sviewer_2.6.2-linux.1_amd64.deb) | `sudo apt install ./sviewer_2.6.2-linux.1_amd64.deb` |
-| **Linux (通用 x86-64 免安装版)** | `SViewer-2.6.2-linux.1-x86_64.tar.gz` | [下载 Linux 免安装版](https://github.com/1548san/SViewer/releases/download/v2.6.2/SViewer-2.6.2-linux.1-x86_64.tar.gz) | `tar -xzf SViewer-2.6.2-linux.1-x86_64.tar.gz && ./SViewer/SViewer` |
-| **校验文件** | `SHA256SUMS.txt` | [下载 SHA-256 校验文件](https://github.com/1548san/SViewer/releases/download/v2.6.2/SHA256SUMS.txt) | 核对安装包完整性 |
+## Features
 
----
+### Image & Format Support
 
-## 简介
+Fast folder browsing with smooth zoom and low memory footprint. Supports **JPG / JPEG, PNG, BMP, animated GIF, TIFF, WebP, TGA / TAG, PSD (composite), and PDF**.
 
-### 软件截图与功能展示
+![Image Gallery](screenshots/01-Gallery.png)
 
-#### 1. 照片与插画 · 拖进来就能看
-浏览整个文件夹，放大每个细节。支持 JPG / JPEG、PNG、BMP、动图 GIF、TIFF、WebP、TGA / TAG、PSD 合成图以及 PDF。
+### Direct Archive Preview
 
-![照片与插画](screenshots/01-Gallery.png)
+Drop **ZIP, 7z, TAR, TAR.GZ, TAR.BZ2, or TAR.XZ** archives into the window to browse contained images and PDFs in natural sort order without extracting. Adjacent archives are automatically skipped during regular folder navigation.
 
-#### 2. 压缩包预览 · 无需解压直接看
-将 ZIP、7z、TAR、TAR.GZ、TAR.BZ2、TAR.XZ 拖入窗口即可按自然顺序直接预览其中的图片和 PDF；普通浏览文件夹时自动跳过相邻压缩包。
+![Archive Preview](screenshots/02-Archive.png)
 
-![压缩包预览](screenshots/02-Archive.png)
+### Offline OCR Text Extraction
 
-#### 3. 本地文字识别 · 图里的字选中就能复制
-完全在本地识别图片中的文字，长按并拖动即可框选复制，截图里的文字也能直接提取（Linux 端需本机安装 `tesseract-ocr` 及对应语言包）。
+Local optical character recognition directly on displayed images: press and drag to select and copy text from photos or screenshots without external services (on Linux, requires local `tesseract-ocr` and language data).
 
-![文字识别](screenshots/03-OCR.png)
+![Offline OCR](screenshots/03-OCR.png)
 
-#### 4. PDF 阅读 · 翻到你要的那一页
-支持通过文档目录跳转章节；无目录时使用分页缩略图快速定位，放大后按视口高清重渲染。
+### PDF Reader
 
-![PDF 阅读](screenshots/04-PDF.png)
+Supports document outline (table of contents) navigation, thumbnail strip fallback when no outline is present, and crisp viewport-based re-rendering when zoomed in.
 
-#### 5. 绘画参考 · 参考图始终在眼前
-支持窗口置顶、滚轮缩放、自由旋转、水平/垂直翻转、右键框选放大、区域截图，并内置 24fps 动画计时器（6 秒一页），提供深色、浅色与「鈴 美映」三套主题。
+![PDF Reader](screenshots/04-PDF.png)
 
-![绘画参考](screenshots/05-Reference.png)
+### Artist Reference Mode & Animation Timer
 
-#### 6. 工作时间统计 · 记录每周投入
-自动记录本地工作时间并按天统计，1 分钟无输入或窗口最小化时自动暂停，记录仅保存在本机。
+Designed for illustration and animation workflows: always-on-top window mode, wheel zoom, free rotation, horizontal/vertical flip, right-click marquee zoom, region capture, a built-in **24 fps animation timer** (6 seconds per sheet), and three themes (Dark, Light, and *Suzu Mie* / 鈴 美映).
 
-![工作时间统计](screenshots/06-WorkTime.png)
+![Reference Mode](screenshots/05-Reference.png)
 
-#### 7. 原生 Linux 桌面版（Ubuntu / Debian x86-64）
-原生 Linux ELF 启动，随包内置 .NET 运行时与 Noto Sans / Noto Sans SC / Noto Sans JP 字体，无需 Wine；主窗口与设置布局对齐 Windows 原版，支持硬件加速平滑手势缩放、触摸屏优先防自动隐藏栏，以及 Wayland 下通过 `xdg-desktop-portal` 授权后带手柄的框选截屏。
+### Local Work-Time Tracking
 
-![Linux 桌面版](screenshots/07-Linux.png)
+Tracks active session time locally with daily breakdowns. Automatically pauses after 1 minute of inactivity or when the window is minimized; all data stays on the local device.
 
-### Linux 端补充说明
+![Work-Time Tracking](screenshots/06-WorkTime.png)
 
-- 若个别显卡驱动出现渲染异常，可使用 `SVIEWER_SOFTWARE=1 sviewer`（安装版）或 `SVIEWER_SOFTWARE=1 ./SViewer`（免安装版）回退至软件渲染。
-- 如需在 Linux 端使用本地 OCR 选字，可安装 Tesseract 与语言包：
+### Native Linux Desktop Support (x86-64)
+
+Self-contained native Linux ELF build bundling the .NET runtime and Noto Sans / Noto Sans SC / Noto Sans JP fonts (no Wine required). Features feature-parity layout with Windows, hardware-accelerated gesture zoom and touch navigation, touch-friendly toolbar behavior, and interactive region screenshot capture on Wayland via `xdg-desktop-portal`.
+
+![Linux Desktop](screenshots/07-Linux.png)
+
+## Linux Notes
+
+- **Software rendering fallback**: If a GPU driver exhibits rendering glitches, launch with:
   ```bash
-  sudo apt install tesseract-ocr tesseract-ocr-chi-sim tesseract-ocr-jpn tesseract-ocr-eng
+  SVIEWER_SOFTWARE=1 sviewer          # .deb package
+  SVIEWER_SOFTWARE=1 ./SViewer        # portable archive
   ```
-
----
-
-## Overview
-
-**SViewer** is a lightweight, local-first desktop viewer for images, archives, PSD, and PDF files on **Windows (x64)** and **Linux (x86-64)**. All files are processed locally with no account system, no ads, and no cloud uploads.
-
-> **Notice**: This repository is for official binary distribution and release notes only. **Source code is not included**.
-
-- **Windows (Recommended)**: Download from [**Microsoft Store**](https://apps.microsoft.com/detail/9MZT4RTVF8C9) for automatic updates and Store signing.
-- **Windows (Offline Installer)**: Download [`S_VIEWER_Setup_2.6.2.exe`](https://github.com/1548san/SViewer/releases/download/v2.6.2/S_VIEWER_Setup_2.6.2.exe) and run the installer.
-- **Linux (Ubuntu / Debian x86-64)**: Download [`sviewer_2.6.2-linux.1_amd64.deb`](https://github.com/1548san/SViewer/releases/download/v2.6.2/sviewer_2.6.2-linux.1_amd64.deb) and install with `sudo apt install ./sviewer_2.6.2-linux.1_amd64.deb`.
-- **Linux (Portable x86-64)**: Download [`SViewer-2.6.2-linux.1-x86_64.tar.gz`](https://github.com/1548san/SViewer/releases/download/v2.6.2/SViewer-2.6.2-linux.1-x86_64.tar.gz), extract, and run `./SViewer/SViewer`.
-
----
+- **Offline OCR support**: Install Tesseract and the desired language packs:
+  ```bash
+  sudo apt install tesseract-ocr tesseract-ocr-eng tesseract-ocr-chi-sim tesseract-ocr-jpn
+  ```
 
 ## License
 
-Copyright © 2026 Suzukaze.
+Copyright © 2026 Suzukaze. All rights reserved.
 Third-party component notices and license texts are bundled inside each release package.
